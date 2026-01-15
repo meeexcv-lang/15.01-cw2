@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Country Page - WorldRanks | devChallenges.io</title>
+
+    <style>
+      .logo {
+        position: absolute;
+        transform: translateX(600px) translateY(-200px);
+      }
+      body {
+        padding: 0;
+        box-sizing: border-box;
+        margin: 0%;
+        background-color: #1c1d1f;
+      }
+      .container {
+        position: absolute;
+        transform: translateY(-70px);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="background">
+      <img class="w-[1480px] h-[360px]" src="resources/hero-image.jpg" alt="" />
+      <img class="logo" src="resources/Logo.svg" />
+    </div>
+    <div
+      class="container text-white w-[1360px] translate-x-[55px] bg-[#1c1d1f] px-[40px] border-1 rounded-[9px] border-[#282b30]"
+    >
+      <header class="flex flex-row justify-between items-center py-[20px]">
+        <h1 class="font-bold pl-[5px]">Found 234 countries</h1>
+        <div
+          class="flex flex-row gap-[10px] bg-[#282b30] p-[13px] rounded-[9px] justify-center items-center"
+        >
+          <img src="resources/Search.svg" alt="" />
+          <input
+            placeholder="Search by Name, Region, Subregion "
+            name=""
+            id=""
+          />
+        </div>
+      </header>
+      <div class="flex flex-row">
+        <div class="left text-white w-[270px] flex flex-col gap-[50px]">
+          <div class="flex flex-col gap-[10px]">
+            <span class="text-[13px] pl-[5px]">Sort by</span>
+            <div
+              class="flex flex-row w-[240px] border-2 border-[#282b30] h-[40px] rounded-[9px] items-center justify-between px-[10px]"
+            >
+              <h1>Population</h1>
+              <img src="resources/Expand_down.svg" alt="" />
+            </div>
+          </div>
+          <div class="flex flex-col gap-[10px]">
+            <span class="text-[13px] pl-[5px]">Region</span>
+            <div class="flex flex-col gap-[13px]">
+              <div class="flex gap-[10px] flex-row">
+                <div
+                  class="option bg-[#282b30] w-[90px] h-[30px] rounded-[9px] flex justify-center items-center"
+                >
+                  Americas
+                </div>
+                <div
+                  class="option w-[90px] h-[30px] rounded-[9px] flex justify-center items-center"
+                >
+                  Antarctic
+                </div>
+              </div>
+              <div class="flex gap-[10px] flex-row">
+                <div
+                  class="option bg-[#282b30] w-[90px] h-[30px] rounded-[9px] flex justify-center items-center"
+                >
+                  Africa
+                </div>
+                <div
+                  class="option bg-[#282b30] w-[90px] h-[30px] rounded-[9px] flex justify-center items-center"
+                >
+                  Asia
+                </div>
+                <div
+                  class="option bg-[#282b30] w-[90px] h-[30px] rounded-[9px] flex justify-center items-center"
+                >
+                  Europe
+                </div>
+              </div>
+              <div
+                class="option w-[90px] h-[30px] rounded-[9px] flex justify-center items-center"
+              >
+                Oceania
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-col gap-[10px]">
+            <span class="text-[13px] pl-[5px]">Status</span>
+            <div class="flex flex-row gap-[20px] pl-[5px]">
+              <input type="checkbox" />
+              <p>Member of the United Nations</p>
+            </div>
+            <div class="flex flex-row gap-[20px] pl-[5px]">
+              <input type="checkbox" name="" id="" />
+
+              <p>Independent</p>
+            </div>
+          </div>
+        </div>
+        <div class="right pl-[34px]">
+          <header
+            class="flex flex-row border-b-1 pb-[20px] w-[950px] border-[#282b30]"
+          >
+            <p>Flag</p>
+            <p class="pl-[90px]">Name</p>
+            <p class="pl-[120px]">Population</p>
+            <p class="pl-[100px]">Area(km²)</p>
+            <p class="pl-[120px]">Region</p>
+          </header>
+          <div class="countries flex flex-row pt-[20px]">
+            <div class="flags flex flex-col gap-[30px]">
+              <img
+                class="w-[80px] rounded-[5px]"
+                src="resources/China flag.jpg"
+                alt=""
+              />
+              <img
+                class="w-[80px] rounded-[5px]"
+                src="resources/India.jpg"
+                alt=""
+              />
+              <img
+                class="w-[82px] rounded-[5px]"
+                src="resources/US Flag (Vector), an Icon by charnsitr.jpg"
+                alt=""
+              />
+              <div class="w-[80px] h-[50px] rounded-[5px] bg-[#282b30]"></div>
+              <div class="w-[80px] h-[50px] rounded-[5px] bg-[#282b30]"></div>
+              <div class="w-[80px] h-[50px] rounded-[5px] bg-[#282b30]"></div>
+              <div class="w-[80px] h-[50px] rounded-[5px] bg-[#282b30]"></div>
+              <div class="w-[80px] h-[50px] rounded-[5px] bg-[#282b30]"></div>
+              <div class="w-[80px] h-[50px] rounded-[5px] bg-[#282b30]"></div>
+            </div>
+            <div class="names flex flex-col pl-[40px] gap-[60px] pt-[15px]">
+              <p>China</p>
+              <p>India</p>
+              <p>United States</p>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+            </div>
+            <div
+              class="population flex flex-col pl-[63px] gap-[60px] pt-[15px]"
+            >
+              <p>1,402,112,000</p>
+              <p>1,439,323,776</p>
+              <p>329,484,123</p>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+            </div>
+            <div class="area flex flex-col pl-[73px] gap-[60px] pt-[15px]">
+              <p>9,705,961</p>
+              <p>3,287,590</p>
+              <p>9,372,610</p>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+            </div>
+            <div class="region flex flex-col pl-[65px] gap-[60px] pt-[15px]">
+              <p>Asia</p>
+              <p>Asia</p>
+              <p>Americas</p>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+              <div class="w-[110px] h-[15px] rounded-[20px] bg-[#282b30]"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
